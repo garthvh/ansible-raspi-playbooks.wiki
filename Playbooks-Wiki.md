@@ -89,6 +89,12 @@ You can run the playbook with the following command:
 
     ansible-playbook -i ~/ansible/hosts playbooks/setup-retropie-pi-cade.yml
 
+Audio
+    lsusb
+    dmesg | grep C-Media
+    aplay -1
+    sudo nano /usr/share/alsa/alsa.conf
+
 ### PIX-E Gif Camera - Raspbian Lite Image
 
 Runs all of the software steps from the [PIX-E Gif Camera](https://community.makezine.com/share/nick-brewer/pix-e-gif-camera-323965) tutorial at make.
